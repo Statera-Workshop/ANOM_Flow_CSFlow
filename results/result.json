@@ -1,0 +1,17 @@
+{
+ "name": "ua_cs_flow",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9862,
+ "chance": 0.5,
+ "first10_loss": -1.72147,
+ "last10_loss": -2.49387,
+ "gpu_h": 0.105,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 08:20",
+ "notes": "CS-Flow (Rudolph et al. 2022): layer3 features of the image at 3 scales (128/64/32 px input -> 8/4/2 maps), 4 cross-scale coupling blocks (each scale's subnet sees all scales, resized); score = mean z^2 over all scales and positions; normal train 7433, test 6699 (4848 anomalies); steps 3000; seed 777"
+}
